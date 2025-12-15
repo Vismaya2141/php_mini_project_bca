@@ -1,0 +1,15 @@
+# Ignore vendor libraries
+/vendor/
+
+# Ignore node modules
+/node_modules/
+
+# Ignore environment files
+.env
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store 
